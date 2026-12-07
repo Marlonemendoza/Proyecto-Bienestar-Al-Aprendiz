@@ -287,7 +287,7 @@ INSERT INTO citas
                 3,
                 1,
                 1
-            )
+            );
 
 
 COMMIT;
